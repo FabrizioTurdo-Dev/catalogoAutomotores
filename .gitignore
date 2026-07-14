@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.playwright-mcp/
+opencode.json
+page-snapshot.yml
+*.png
+.opencode
+propuesta-comercial.pdf
+propuesta-comercial.html    
+page-snapshot.yml
+assets/
+supabase/
+.env.local
